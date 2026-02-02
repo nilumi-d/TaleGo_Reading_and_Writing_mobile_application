@@ -1,0 +1,39 @@
+<resources>
+    <string name="app_name">TaleGo</string>
+
+    <string name="onboard_back">&#x2039;</string>
+    <string name="onboard1_skip">Next</string>
+    <string name="onboard_next">Next</string>
+    <string name="onboard_done">GET STARTED</string>
+
+    <string name="onboard1_title_line1">Read Anywhere,</string>
+    <string name="onboard1_title_line2">Anytime</string>
+    <string name="onboard1_subtitle">Access thousands of books across genres, right from your pocket</string>
+
+    <string name="onboard2_title">Listen on the Go</string>
+    <string name="onboard2_subtitle">Switch from reading to listening anytime, and enjoy your books hands-free</string>
+
+    <string name="onboard3_title">Write Your Story</string>
+    <string name="onboard3_subtitle">Create, edit, and publish your own tales for the world to read</string>
+
+    <string name="signup_title">Create Your Account</string>
+    <string name="hint_name">Enter Your Name</string>
+    <string name="hint_email">Enter Your Email</string>
+    <string name="remember_me">Remember me</string>
+    <string name="signup">Sign Up</string>
+    <string name="or_continue">Or continue with</string>
+    <string name="already_have">Already have an account?</string>
+    <string name="login">Login</string>
+
+    <string name="login_title">Login</string>
+    <string name="hint_username">Username</string>
+    <string name="hint_password">Password</string>
+    <string name="login_btn">Login</string>
+    <string name="forgot_password">Forget Password?</string>
+    <string name="or">or</string>
+    <string name="create_account_q">Create account?</string>
+    <string name="sign_up">Sign up</string>
+
+    <string name="kings_title">Kings of 2025!</string>
+
+</resources>

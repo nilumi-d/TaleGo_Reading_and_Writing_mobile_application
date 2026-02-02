@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <color name="ob1_bg">#F8E4DE</color>    <!--primary peach clr-->
+    <color name="white">#FFFFFFFF</color>
+    <color name="field_fill">#DADADA</color>
+    <color name="field_hint">#9E9E9E</color>
+    <color name="divider_grey">#C9C5CA</color>
+    <color name="reading_bg">#FFF1E6E1</color>
+    <color name="text_light">#999999</color>
+    <color name="divider">#E0E0E0</color>
+    <color name="write_story_bg">#F5E6E0</color>
+    <color name="media_upload_bg">#E8E8E8</color>
+    <color name="hint_text">#AAAAAA</color>
+    <color name="inactive_button">#CCCCCC</color>
+    <color name="library_bg">#F5E6E0</color>
+    <color name="bottom_nav_bg">#F5E6E0</color>
+    <color name="bottom_nav_border">#E0D0C4</color>
+    <color name="book_bg">#FFFFFF</color>
+    <color name="ob_button_text">#FFFFFFFF</color>
+    <color name="progress_bg">#E0E0E0</color>
+    <color name="profile_bg">#F8E4DE</color>
+
+
+    <color name="black">#FF000000</color>   <!--secondary black clr-->
+    <color name="ob1_text_primary">#202020</color>
+    <color name="ob1_text_secondary">#4A4A4A</color>
+    <color name="ob1_dot_active">#2E2B2A</color>
+    <color name="reading_text_primary">#FF2C2C2C</color>
+    <color name="reading_text_secondary">#FF666666</color>
+    <color name="text_primary">#333333</color>
+    <color name="text_secondary">#666666</color>
+
+
+    <color name="ob_button_orange">#FF7A21</color>  <!--Accent orange clr-->
+    <color name="ob_button_orange_pressed">#E76B1D</color>
+    <color name="ob1_dot_inactive">#FFA78E</color>
+    <color name="logout_red">#FF4444</color>
+    <color name="status_bar_color">#80BD7A5B</color>
+    <color name="reading_accent">#FF8B4513</color>
+    <color name="profile_header_start">#FF8A65</color>
+    <color name="profile_header_end">#FF7043</color>
+    <color name="primary_orange">#FF6B35</color>
+    <color name="check_green">#4CAF50</color>
+
+</resources>

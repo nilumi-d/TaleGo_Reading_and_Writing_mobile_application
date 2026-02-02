@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Big rounded corners for TextInputLayout boxes -->
+    <style name="RoundedBig">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">28dp</item>
+    </style>
+
+    <!-- Pill style button -->
+    <style name="PillButton">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">28dp</item>
+    </style>
+
+    <style name="Theme.YourApp.NoActionBar" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="android:statusBarColor">@color/status_bar_color</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+
+    <!--for reading page-->
+    <style name="Theme.YourApp.Reading" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="android:statusBarColor">@color/reading_bg</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:navigationBarColor">@color/reading_bg</item>
+    </style>
+
+</resources>
